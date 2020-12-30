@@ -1,4 +1,4 @@
-# Wiki Algo X
+# Wiki Algo X version 1.0.1
 ## 1- Les variables:
 La syntaxe pour déclarer une variable: `Var var_name : TYPE ;`
   
